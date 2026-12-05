@@ -13,6 +13,6 @@
     <PackageVersion Include="System.CommandLine" Version="2.0.15" />
     <!-- Tests -->
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="10.11.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
 </Project>
